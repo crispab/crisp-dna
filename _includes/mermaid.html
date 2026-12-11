@@ -1,0 +1,23 @@
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: 'base',
+    fontFamily: 'Inter, system-ui, sans-serif',
+    themeVariables: {
+      fontFamily: 'Inter, system-ui, sans-serif',
+      fontSize: '14px',
+      primaryColor: '#e4efe9',
+      primaryBorderColor: '#6ea785',
+      primaryTextColor: '#11262b',
+      lineColor: '#3d5f67',
+      secondaryColor: '#f1efe6',
+      tertiaryColor: '#f9f7f0',
+      clusterBkg: '#f9f7f0',
+      clusterBorder: '#c1d5bc',
+      edgeLabelBackground: '#ffffff'
+    },
+    flowchart: { curve: 'basis', htmlLabels: true, wrappingWidth: 230 }
+  });
+  await mermaid.run({ querySelector: 'pre.mermaid' });
+</script>
