@@ -3,6 +3,7 @@ title: Recruitment
 description: "How Crisp grows slowly and carefully: we don't actively recruit, we are picky about who we bring in, and we aim for a few new consultants per year."
 prev_section: decisions.html
 next_section: communication.html
+mermaid: true
 ---
 
 Recruitment - how we grow
@@ -33,9 +34,10 @@ We don't have an HR department or recruiters, so there's not much bandwidth or i
 
 Our minimum bar is:
 
-1.  Someone at Crisp is willing to be a "puller" for the candidate. That's our internal term for the person "pulling" an initiative and making sure things move forward, and that the candidate is well-treated. Similar to the bun holder in our [bun protocol](bun-protocol.html).
-2.  At least one us has worked with the candidate before. We want someone to say "Hey, I've worked with her before, she's awesome! We'd be IDIOTS not to let her join!"
-3.  No one has vetoed the candidate.
+1.  At least one of us has worked with the candidate before and recommends them. We want someone to say "Hey, I've worked with her before, she's awesome! We'd be IDIOTS not to let her join!"
+2.  That person is willing to be a "puller" for the candidate. That's our internal term for the person who gets things going and makes sure the candidate is well-treated. Similar to the bun holder in our [bun protocol](bun-protocol.html).
+3.  Three Crispers volunteer to form a recruitment group for the candidate. No volunteers, no recruitment.
+4.  No one has a remaining, motivated objection to the candidate.
 
 This considerably limits the number of applicants.
 
@@ -79,24 +81,88 @@ Of course, not everyone at Crisp has all these traits. But this is typically the
 What's the recruitment process?
 -------------------------------
 
-This is a work in progress. We've decided to clarify the process a little bit and experiment! The default process is as follows (we handle exceptions the same we make any other [decisions](decisions.html) at Crisp):
+We used to let the puller drive the whole thing, and then decide on candidates together at the next unconference. That took a lot of time where nothing much happened, it rested heavily on one person, and it could get a bit too personal for everyone involved. So we changed it!
 
-1.  Mr X (a candidate) approaches us and asks to join Crisp.
-2.  Ms Y says she'd be happy to be X's "puller". All candidates must have a "puller" to proceed with the recruitment process. First requirement is met!
-3.  Y makes sure that the other minimum requirements are met:
-    1.  She finds out which Crispers have worked with Mr X before and what they think of him. That takes care of the requirement that someone has worked with X before.
-    2.  If those who know X give a thumbs up, he's now an official candidate. At this point she sends an email to the Crispers, for example:  "I think X should be a Crisper, because \[reasons\]. Anyone against?". She also adds Mr X to the recruitment document.
-    3.  Then she does what she deems necessary to make sure that people at Crisp know about X and have a chance to get to know him. She might organize interviews or tests or she might invite X to join the next [hack summit](hack-summit.html). She makes sure that no one is against X becoming a Crisper. As long as no one is against hiring X we keep going forward with the process. Now all the minimum requirements have been met.
-4.  It's now time for Y and all the "pullers" for other potential candidates (plus anyone else interested) to get together and compare the candidates based on our "nice to have" criteria. This is one of the new steps added so we can be sure that we're not saying no to a really good candidate just because we've filled our "hiring quota". The "pullers" put together a list of candidates we should consider, all other candidates are rejected.
+The big difference: **a small recruitment group runs each recruitment, all the way to the decision**. Everyone else at Crisp gets their say early on, including the chance to object.
 
-What happens if Y wants to recruit X? In that case Y starts at Step 3i, and once it's clear that there are no objections from the other Crispers, she contacts X and if he's on board and would like to join, she then proceeds to step 3ii. The rest of the process is the same. This gives X a chance to get to know the rest of us, and we get a chance to get to know him.
+This process covers Crisp consultants. It doesn't cover hiring office staff or sales people, and it doesn't say how many new Crispers we take in per year. As always, we handle exceptions the same way we make any other [decisions](decisions.html) at Crisp.
 
-**At the next unconference (we currently have 3/year):**
+<pre class="mermaid" aria-label="Flowchart of the recruitment process at Crisp">
+flowchart TD
+    subgraph unknown ["If no Crisper has worked with the candidate"]
+        U1(["Mutual interest, but no Crisper has worked with the candidate"]) --> U2["Find an assignment where a Crisper and the candidate can work together (for example as a subcontractor)"]
+        U2 --> U3{"Is the Crisper still positive?"}
+        U3 -- No --> U4(["The process ends"])
+    end
+    U3 -- Yes --> B
+    A(["A Crisper has worked with the candidate and recommends them"]) --> B["Puller and candidate get in touch"]
+    B --> C["Puller explains how Crisp works"]
+    C --> D["Puller tells Crisp about the candidate and makes sure a recruitment group of three is formed"]
+    D --> E["The recruitment group takes over responsibility and contact with the candidate"]
+    E --> F["Group asks all Crispers for experiences and objections, and sets up a chance for Crisp to meet the candidate"]
+    F --> G{"Any remaining motivated objection?"}
+    G -- Yes --> Z
+    G -- "No: tell Crisp and the puller" --> H["Group may ask for a letter, CV and references, and interviews the candidate"]
+    H --> I{"Go ahead?"}
+    I -- No --> Z
+    I -- "Yes: tell Crisp and the puller" --> J["Sales person assesses consultant fit and market value"]
+    J --> K{"Go ahead?"}
+    K -- No --> Z
+    K -- "Yes: tell Crisp and the puller" --> L["Group may check references"]
+    L --> M{"Group accepts the candidate?"}
+    M -- "Yes: welcome!" --> Z
+    M -- No ---> Z
+    Z(["Group tells the candidate and Crisp. The process ends."])
+</pre>
 
-1.  Y and the other pullers present the candidates they feel are best suited, and all the Crispers decide which candidates to accept or reject.
-2.  By default we accept one candidate per conference, but this is the perfect opportunity for handling exceptions. If we have more than one candidate who we would really like to invite to join us, we might decide that we can manage the growing pains and take on more than one candidate. If no candidate is selected, that's also ok, we don't need to grow at each conference, and we prefer to make sure we have a great match than to fill a quota.
+Here's how it plays out. Say Mr X (a candidate) wants to join Crisp, and Ms Y has worked with him before.
 
-Bottom line: As long as even one single Crisper is against hiring a candidate, we won't do it. We're not really fond of vetoes, but for recruiting it feels motivated. We prefer the risk of rejecting a good candidate, over the risk of accepting a bad candidate.
+1.  Y gets in touch with X and becomes his puller. She tells him how Crisp works (this DNA is a good start!).
+2.  Y tells the rest of Crisp about X and makes sure a recruitment group is formed. She shares her experiences of working with X, and her quality stamp, with the group. Then she lets go: from here on the group owns the recruitment and the contact with X.
+3.  The group emails all Crispers asking for experiences of X and any objections, and sets up an opportunity for Crisp to meet him. If there's a remaining, motivated objection, the process ends here.
+4.  If not, the group lets Crisp and Y know that we're taking another step. They might ask X for a letter, a CV and references, and they interview him.
+5.  If the group wants to go ahead, they ask our sales person to assess X's market value and how well he'd do as a consultant. That's advice, not a decision. The group decides whether to go on.
+6.  The group checks references if they feel like it, and then decides whether X becomes a Crisper. A yes means all three can stand behind it.
+7.  Whatever the outcome, the group tells X and the rest of Crisp.
+
+Each time the group decides to go ahead, they tell Crisp and the puller. No black boxes!
+
+What if none of us has worked with X, but we're curious about each other? Then we try to find an assignment where X can work with a Crisper, for example as a subcontractor. If that Crisper is still positive afterwards, we start at step 1 above.
+
+### The puller
+
+The puller is a guide, not a driver. The puller:
+
+-   Has the first contact with the candidate, typically because they've worked together.
+-   Introduces the candidate to how Crisp works.
+-   Makes sure a recruitment group is formed, but isn't part of it.
+-   Gives the group their quality stamp and their observations from working with the candidate.
+-   Then hands over responsibility to the group, which takes the candidate through the process to a decision.
+
+### The recruitment group
+
+Instead of the puller driving the recruitment, the puller puts together a group to do it. Each candidate gets a new group. If we can't find volunteers for a group, we say no thanks to the candidate.
+
+The group must:
+
+-   Be three Crispers (consultants). The puller isn't one of them, and neither is our sales person.
+-   Be able to evaluate the candidate's core skills.
+-   Be able to evaluate the softer sides too.
+
+Nice to have:
+
+-   Different perspectives are represented.
+-   A gender mix.
+-   Nobody sits in more than two groups in a row.
+
+The group is responsible for:
+
+-   Running the recruitment according to the process above.
+-   Being transparent and communicating with Crisp and the candidate.
+-   Deciding whether the candidate joins Crisp.
+-   Keeping our interview templates up to date. It's up to each group how much they use interview templates, references, CVs and so on.
+
+Bottom line: we prefer the risk of rejecting a good candidate over the risk of accepting a bad one. An awesome person is worth waiting for.
 
 How does on-boarding work?
 --------------------------

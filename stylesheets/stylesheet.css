@@ -841,6 +841,14 @@ pre {
 }
 pre code { padding: 0; background: none; }
 
+#main-content pre.mermaid {
+  padding: var(--space-lg);
+  border: 1px solid var(--color-grey);
+  background: var(--color-white);
+  text-align: center;
+}
+#main-content pre.mermaid svg { max-width: 100%; height: auto; }
+
 table {
   width: 100%;
   border: 1px solid var(--color-grey);
